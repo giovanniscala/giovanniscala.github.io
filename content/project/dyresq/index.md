@@ -17,4 +17,4 @@ external_link: ""
 
 My NCN SONATA 21 project, *Dynamical Resources of Multipartite Quantum Systems* (DyResQ), asks how long entanglement survives when a quantum system interacts with its environment. We use theory and numerical simulations to study how noise affects entanglement shared across several particles and how measurements at different times can reveal it.
 
-[Recruitment and official application links](/open-positions/).
+[Recruitment archive (applications closed)](/open-positions/).
