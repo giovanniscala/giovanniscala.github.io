@@ -22,7 +22,7 @@ main:
   - name: Talks
     url: 'talks/'
     weight: 60
-  - name: Open Positions
+  - name: Recruitment
     url: 'open-positions/'
     weight: 70
   - name: CV
